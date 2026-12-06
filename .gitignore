@@ -1,0 +1,9 @@
+.vscode/
+teste_luis/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter-generated files
+.ipynb_checkpoints/
