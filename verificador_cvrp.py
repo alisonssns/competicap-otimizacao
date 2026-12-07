@@ -7,8 +7,11 @@
 #  No Colab: envie os dois arquivos (icone de pasta, a esquerda) e
 #  ajuste os nomes abaixo. Depois execute a celula.
 # =====================================================================
-ARQ_INSTANCIA = "cvrp_instancia_A.txt"
-ARQ_SOLUCAO   = "teste.txt"
+
+arq = "cvrp-n121-Q130.txt"
+
+ARQ_INSTANCIA = f"inputs/{arq}"
+ARQ_SOLUCAO   = f"outputs/out_{arq}"
 DESENHAR      = True
 ROTULOS       = True        # escreve o numero de cada cliente no grafico
 

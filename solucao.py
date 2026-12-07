@@ -256,8 +256,8 @@ def aleatorizar(rotas: list[list], cargas: list, inst: dict, trocas: int = 3):
 
     return True
 
-
-inst_infos = ler_instancia("cvrp_instancia_A.txt")
+entrada = "cvrp-n121-Q130.txt"
+inst_infos = ler_instancia(f"inputs/{entrada}")
 
 rotas, cargas = clarke_wright(inst_infos)
 busca_local(rotas, cargas, inst_infos)
@@ -266,7 +266,7 @@ d = inst_infos["d"]
 
 custo_atual = custo_total(rotas, d)
 
-for i in range(10000):
+for i in range(2000):
     novas_rotas = copy.deepcopy(rotas)
     novas_cargas = copy.deepcopy(cargas)
 
@@ -281,4 +281,4 @@ for i in range(10000):
             cargas = novas_cargas
             custo_atual = custo_novo
 
-gravar_solucao("teste.txt", "alisson", inst_infos, rotas)
+gravar_solucao(f"outputs/out_{entrada}", "alisson", inst_infos, rotas)
